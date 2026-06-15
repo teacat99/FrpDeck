@@ -34,7 +34,7 @@ RUN CGO_ENABLED=0 go build \
       ./cmd/server/
 
 # ---- Stage 3: runtime ----
-FROM alpine:3.23
+FROM alpine:3.24
 
 # OCI-standard labels: rendered into image metadata for registries / scanners.
 ARG APP_VERSION=dev
